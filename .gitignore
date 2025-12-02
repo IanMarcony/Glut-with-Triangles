@@ -1,0 +1,52 @@
+# Executáveis
+*.exe
+*.out
+*.app
+Traingulos/bin/
+Traingulos/obj/
+
+# Arquivos de objeto e bibliotecas
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+
+# Code::Blocks
+*.cbp
+*.depend
+*.layout
+*.save
+
+# Arquivos de benchmark/dados gerados
+benchmark_data.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporários
+*.tmp
+*.bak
+*.log
